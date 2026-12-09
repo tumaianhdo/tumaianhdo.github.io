@@ -241,6 +241,129 @@ kbd {
 	box-shadow: inset 0 -1px 0 $color_pink_swan;
 }
 
+// about page
+.about-hero {
+	display: flex;
+	align-items: center;
+	gap: 1.75rem;
+	margin-bottom: 1.5rem;
+	text-align: left;
+	@media #{$small} {
+		flex-direction: column;
+		text-align: center;
+	}
+}
+.about-hero-photo {
+	height: 140px;
+	width: 140px;
+	flex: 0 0 auto;
+}
+.about-hero-text {
+	flex: 1 1 auto;
+}
+.about-lead {
+	@include font-rem(18);
+	line-height: 1.6;
+	margin: 0 0 .75rem;
+	text-align: left;
+	@media #{$small} {
+		text-align: center;
+	}
+}
+.about-body {
+	line-height: 1.7;
+}
+.about-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5rem;
+	@media #{$small} {
+		justify-content: center;
+	}
+}
+.badge {
+	display: inline-flex;
+	align-items: center;
+	gap: .4rem;
+	@include font-rem(13);
+	font-weight: 600;
+	padding: .4rem .75rem;
+	border-radius: 999px;
+	background: rgba($info, 0.12);
+	color: darken($info, 10%);
+	border: 1px solid rgba($info, 0.25);
+}
+.chip-list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .6rem;
+	list-style: none;
+	padding: 0;
+	margin: .75rem 0 1.5rem;
+}
+.chip {
+	display: inline-flex;
+	align-items: center;
+	gap: .45rem;
+	@include font-rem(14);
+	padding: .5rem .9rem;
+	border-radius: 8px;
+	background: $white;
+	color: $color_shark;
+	box-shadow: 0 2px 6px rgba($color_shark, 0.12);
+	border-left: 3px solid $info;
+	@include transition((transform .2s ease, box-shadow .2s ease));
+	&:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 8px 16px rgba($color_shark, 0.18);
+	}
+}
+.quick-links {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1rem;
+	margin: .75rem 0 1rem;
+	@media #{$small} {
+		grid-template-columns: 1fr;
+	}
+}
+.quick-link-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: .35rem;
+	padding: 1.1rem 1.25rem;
+	border-radius: 10px;
+	background: $white;
+	color: $color_shark;
+	text-decoration: none;
+	border-left: 4px solid $info;
+	box-shadow: 0 2px 6px rgba($color_shark, 0.12);
+	@include transition((transform .2s ease, box-shadow .2s ease, border-color .2s ease));
+	i {
+		@include font-rem(22);
+		color: $info;
+	}
+	.quick-link-title {
+		@include font-rem(16);
+		font-weight: 700;
+		color: $color_shark;
+	}
+	.quick-link-desc {
+		@include font-rem(13);
+		font-weight: 300;
+		color: $color_fuscous_gray;
+	}
+	&:hover {
+		transform: translateY(-3px);
+		box-shadow: 0 10px 22px rgba($color_shark, 0.2);
+		border-left-color: $red;
+		i {
+			color: $red;
+		}
+	}
+}
+
 // go up button
 .goup-container {
     border-radius: 50% !important;

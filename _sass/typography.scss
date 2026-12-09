@@ -37,6 +37,14 @@ h3.title a {
 	color: $color_shark;
 	text-decoration: none;
 }
+.content h3 {
+	text-align: left;
+	margin: 1.75rem 0 .25rem;
+	@include font-rem(20);
+	letter-spacing: .02em;
+	border-left: 4px solid $info;
+	padding-left: .6rem;
+}
 
 // post list
 .post-list {
