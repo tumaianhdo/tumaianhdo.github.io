@@ -1,11 +1,6 @@
 	<nav id="dl-menu" class="dl-menuwrapper" role="navigation">
 		<button class="dl-trigger">Open Menu</button>
 		<ul class="dl-menu">
-			<li class="dl-menu-profile">
-				<img src="{{ site.url }}/{{ site.avatar }}" alt="{{ site.title }} photo" class="dl-menu-avatar">
-				<span class="dl-menu-name">{{ site.title }}</span>
-				<span class="dl-menu-tagline">{{ site.bio }}</span>
-			</li>
 			{% assign current = page.url | remove: 'index.html' %}
 			<li><a href="{{ site.url }}/" {% if current == '/' %}class="active" aria-current="page"{% endif %}><i class="fa fa-fw fa-home" aria-hidden="true"></i> Home</a></li>
 			<!-- <li>
