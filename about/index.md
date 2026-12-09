@@ -8,7 +8,7 @@ next: experience
 ---
 
 <div class="about-hero">
-    <img src="{{ site.avatar }}" alt="{{ site.title }}" class="img-circle about-hero-photo" loading="lazy">
+    <img src="{{ site.url }}/{{ site.avatar }}" alt="{{ site.title }}" class="img-circle about-hero-photo" loading="lazy">
     <div class="about-hero-text">
         <p class="about-lead">I am a Machine Learning Engineer at <a href="https://caddi.com">CADDi</a>, building ML/VLM/GenAI solutions for the manufacturing domain &mdash; RAG, agentic pipelines, cross-modal retrieval, and 3D spatial understanding and mapping. I hold a Ph.D. in Computer Science from the <a href="https://www.usc.edu">University of Southern California</a>, advised by Professor <a href="https://deelman.isi.edu">Ewa Deelman</a>, and I'm Oxford ML&times;Finance-trained.</p>
         <div class="about-badges">

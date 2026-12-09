@@ -4,14 +4,15 @@
   # url: /resume/
 - title: About
   url: /about
+  icon: user
 - title: Experience
   url: /experience
+  icon: briefcase
 - title: Education
   url: /education
+  icon: graduation-cap
 - title: Publications
   url: /publications
+  icon: book
 # - title: All Posts
 #   url: /posts
-
-
-
