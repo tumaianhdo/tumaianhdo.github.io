@@ -95,13 +95,13 @@
 			</li> -->
 			{% for link in site.data.navigation %}
 		    {% if link.url contains 'http' %}
-		        {% assign domain = '' %}
+		        {% assign href = link.url %}
 		        {% else %}
-		        {% assign domain = site.url %}
+		        {% assign href = link.url | absolute_url %}
 		    {% endif %}
 		    {% assign is_active = false %}
 		    {% if current contains link.url %}{% assign is_active = true %}{% endif %}
-		    <li><a href="{{ domain }}{{ link.url }}" {% if is_active %}class="active" aria-current="page"{% endif %} {% if link.url contains 'http' %}target="_blank" rel="noopener noreferrer"{% endif %}>{% if link.icon %}<i class="fa fa-fw fa-{{ link.icon }}" aria-hidden="true"></i> {% endif %}{{ link.title }}</a></li>
+		    <li><a href="{{ href }}" {% if is_active %}class="active" aria-current="page"{% endif %} {% if link.url contains 'http' %}target="_blank" rel="noopener noreferrer"{% endif %}>{% if link.icon %}<i class="fa fa-fw fa-{{ link.icon }}" aria-hidden="true"></i> {% endif %}{{ link.title }}</a></li>
 		  {% endfor %}
 		</ul><!-- /.dl-menu -->
 	</nav><!-- /.dl-menuwrapper -->

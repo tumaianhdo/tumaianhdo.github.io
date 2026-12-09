@@ -28,10 +28,10 @@ layout: compress
                         <ul>
                             <li class="wow fadeInLeft" data-wow-duration="1.5s">
                                 <!-- <div class="resume-content"> -->
-                                    <a class="zoombtn" href="{{ site.url }}{{ post.url }}">{{ post.title }}</a>
+                                    <a class="zoombtn" href="{{ post.url | absolute_url }}">{{ post.title }}</a>
                                     <p>{{ post.excerpt }}</p>
                                 <!-- </div> -->
-                                <a href="{{ site.url }}{{ post.url }}" class="btn zoombtn">Read More</a>
+                                <a href="{{ post.url | absolute_url }}" class="btn zoombtn">Read More</a>
                             </li>
                         </ul>
                             {% endif %}
