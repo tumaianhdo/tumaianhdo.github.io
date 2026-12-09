@@ -10,7 +10,7 @@ next: experience
 <div class="about-hero">
     <img src="{{ site.avatar }}" alt="{{ site.title }}" class="img-circle about-hero-photo" loading="lazy">
     <div class="about-hero-text">
-        <p class="about-lead">I am a Machine Learning Engineer at <a href="https://caddi.com">CADDi</a>, building production VLM/GenAI systems &mdash; RAG, agentic pipelines, and cross-modal retrieval. I hold a Ph.D. in Computer Science from the <a href="https://www.usc.edu">University of Southern California</a>, advised by Professor <a href="https://deelman.isi.edu">Ewa Deelman</a>, and I'm Oxford ML&times;Finance-trained.</p>
+        <p class="about-lead">I am a Machine Learning Engineer at <a href="https://caddi.com">CADDi</a>, building ML/VLM/GenAI solutions for the manufacturing domain &mdash; RAG, agentic pipelines, cross-modal retrieval, and 3D spatial understanding and mapping. I hold a Ph.D. in Computer Science from the <a href="https://www.usc.edu">University of Southern California</a>, advised by Professor <a href="https://deelman.isi.edu">Ewa Deelman</a>, and I'm Oxford ML&times;Finance-trained.</p>
         <div class="about-badges">
             <span class="badge"><i class="fa fa-fw fa-briefcase" aria-hidden="true"></i> ML Engineer, CADDi</span>
             <span class="badge"><i class="fa fa-fw fa-graduation-cap" aria-hidden="true"></i> Ph.D., USC</span>
@@ -27,7 +27,7 @@ next: experience
     <li class="chip"><i class="fa fa-fw fa-comments" aria-hidden="true"></i> VLMs &amp; GenAI</li>
     <li class="chip"><i class="fa fa-fw fa-search" aria-hidden="true"></i> RAG &amp; Agentic Pipelines</li>
     <li class="chip"><i class="fa fa-fw fa-cube" aria-hidden="true"></i> Cross-Modal 2D&ndash;3D Retrieval</li>
-    <li class="chip"><i class="fa fa-fw fa-server" aria-hidden="true"></i> MLOps on GCP</li>
+    <li class="chip"><i class="fa fa-fw fa-cubes" aria-hidden="true"></i> 3D &amp; Spatial</li>
 </ul>
 
 ### Research Background
