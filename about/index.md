@@ -10,7 +10,7 @@ next: experience
 <div class="about-hero">
     <img src="{{ site.avatar | absolute_url }}" alt="{{ site.title }}" class="img-circle about-hero-photo" loading="lazy">
     <div class="about-hero-text">
-        <p class="about-lead">I am a Machine Learning Engineer at <a href="https://caddi.com">CADDi</a>, building ML/VLM/GenAI solutions for the manufacturing domain &mdash; RAG, agentic pipelines, cross-modal retrieval, and 3D spatial understanding and mapping. I hold a Ph.D. in Computer Science from the <a href="https://www.usc.edu">University of Southern California</a>, advised by Professor <a href="https://deelman.isi.edu">Ewa Deelman</a>, and I'm Oxford ML&times;Finance-trained.</p>
+        <p class="about-lead">I am a Machine Learning Engineer at <a href="https://caddi.com">CADDi</a>, building ML/VLM/GenAI solutions for the manufacturing domain &mdash; RAG, agentic pipelines, cross-modal retrieval, and 3D spatial understanding and mapping. I hold a Ph.D. in Computer Science from the <a href="https://www.usc.edu">University of Southern California</a>, advised by Professor <a href="https://deelman.isi.edu">Ewa Deelman</a>. My Ph.D. research focused on making large-scale scientific workflows run efficiently on HPC and cloud platforms &mdash; from in situ data processing to resource provisioning for ensembles of simulations.</p>
         <div class="about-badges">
             <span class="badge"><i class="fa fa-fw fa-briefcase" aria-hidden="true"></i> ML Engineer, CADDi</span>
             <span class="badge"><i class="fa fa-fw fa-graduation-cap" aria-hidden="true"></i> Ph.D., USC</span>
@@ -19,7 +19,7 @@ next: experience
     </div>
 </div>
 
-<p class="about-body">Before CADDi, I was a Senior Algorithm Engineer at <a href="https://bioturing.com">BioTuring</a> and a Senior Machine Learning Engineer at <a href="https://momo.vn">MoMo</a>, shipping production ML pipelines for cell-nuclei segmentation and financial fraud detection, respectively. I received my Bachelor of Engineering in Computer Engineering (Honors Program) from the <a href="https://www.hcmut.edu.vn">Ho Chi Minh City University of Technology, Vietnam National University</a>. My Ph.D. research focused on making large-scale scientific workflows run efficiently on HPC and cloud platforms &mdash; from in situ data processing to resource provisioning for ensembles of simulations.</p>
+<p class="about-body">Before CADDi, I was a Senior Algorithm Engineer at <a href="https://bioturing.com">BioTuring</a> and a Senior Machine Learning Engineer at <a href="https://momo.vn">MoMo</a>, shipping production ML pipelines for cell-nuclei segmentation and financial fraud detection, respectively. I received my Bachelor of Engineering in Computer Engineering (Honors Program) from the <a href="https://www.hcmut.edu.vn">Ho Chi Minh City University of Technology, Vietnam National University</a>.</p>
 
 ### Current Focus
 
