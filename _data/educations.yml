@@ -1,14 +1,14 @@
 education_history:
   - organization: UNIVERSITY OF SOUTHERN CALIFORNIA (USC)
     location: USA
-    title: Ph.D. Candidate in Computer Science
-    duration: 2017 - Present
+    title: Ph.D. &amp; M.Sc. in Computer Science
+    duration: 2017 - 2022
     url: https://www.usc.edu
-    description: 
+    description: Advisor&#58; <a style="font-size:1rem;" href="https://deelman.isi.edu">Ewa Deelman</a>. Dissertation&#58; <i>Optimizing Execution of In Situ Workflows</i> &mdash; improving data pipeline efficiency under resource constraints.
 
   - organization: HO CHI MINH UNIVERSITY OF TECHNOLOGY (HCMUT)
     location: VIETNAM
-    title: B.E. in Computer Engineering, Honors Program 
+    title: B.E. in Computer Engineering, Honors Program
     duration: 2011 - 2016
     url: https://www.hcmut.edu.vn
-    description: 
+    description: GPA 8.55/10.00. Thesis on methods for large-scale parallel application reliability &mdash; highest score among concurrent defenses.

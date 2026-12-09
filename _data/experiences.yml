@@ -1,10 +1,31 @@
 experience_history:
+  - organization: CADDi
+    location: Ho Chi Minh City, Vietnam
+    title: Machine Learning Engineer
+    duration: February 2025 - Present
+    url: https://caddi.com
+    description: Shipping a VLM-based fit-tolerance estimation service from PoC to a staging inference worker with full unit/e2e test coverage. Benchmarked open-source embeddings/LLMs for RAG, replacing a proprietary embedding model with a better and cheaper open-source one, and designed LLM-benchmark quality criteria plus a spatial-reasoning VQA benchmark for VLMs. Built a cross-modal 2D&ndash;3D retrieval system using contrastive learning with distributed/GPU-efficient training and domain-gap generalization from synthetic to real data. Developed VLM-assisted PMI-to-3D-face mapping pipelines with standards-compliant STEP export.
+
+  - organization: BIOTURING
+    location: Ho Chi Minh City, Vietnam
+    title: Senior Algorithm Engineer
+    duration: May 2024 - February 2025
+    url: https://bioturing.com
+    description: Led a team shipping a production Python/ML pipeline for a deep-learning web app performing cell-nuclei segmentation and classification.
+
+  - organization: MOMO (M_SERVICE)
+    location: Ho Chi Minh City, Vietnam
+    title: Senior Machine Learning Engineer
+    duration: November 2022 - April 2024
+    url: https://momo.vn
+    description: Built production ML pipelines (Python, GCP) on users' transaction data to detect risky behavior and reduce fraud-driven losses for a regulated financial-services product. Detected falsified onboarding merchant information, redirecting QC/compliance effort toward the highest-risk merchants and improving data quality and audit-readiness.
+
   - organization: INFORMATION SCIENCES INSTITUTE
     location: Marina Del Rey, CA, USA
     title: Graduate Research Assistant
-    duration: August 2017 - Present
+    duration: August 2017 - July 2022
     url: https://www.isi.edu
-    description: I am part of the <a style="font-size:1rem;" href="https://scitech.group">Science Automation Technologies</a> group and mainly working in the project <a style="font-size:1rem;" href="https://analytics4md.org">Analytics4MD</a>. My research topic is more concerned about how to enable efficient executions of in situ analyses that co-locates with large-scale simulations using in-memory staging in leadership-class computing platforms.
+    description: I was part of the <a style="font-size:1rem;" href="https://scitech.group">Science Automation Technologies</a> group and worked on the project <a style="font-size:1rem;" href="https://analytics4md.org">Analytics4MD</a>. My research focused on enabling efficient executions of in situ analyses that co-locate with large-scale simulations using in-memory staging in leadership-class computing platforms.
 
   - organization: UNIVERSITY OF SOUTHERN CALIFORNIA
     location: Los Angeles, CA, USA
@@ -15,7 +36,7 @@ experience_history:
 
   - organization: LAWRENCE LIVERMORE NATIONAL LABORATORY
     location: Livermore, CA, USA
-    title: Research Intern 
+    title: Research Intern
     duration: May 2018 - August 2018
     url: https://www.llnl.gov
     description: I collaborated with computer scientists in the <a style="font-size:1rem;" href="https://computing.llnl.gov/casc">Center for Applied Scientific Computing (CASC)</a> to enable data analytics workflows that couple high-performance computing simulations with Big Data analytics using node-local storage.
@@ -27,7 +48,7 @@ experience_history:
     url: https://novobi.com
     description: I worked with Cloud Infrastructure team and built an automated system for deploying, testing and delivering packages of health care applications.
 
-  - organization: HIGH PERFORMANCE COMPUTING LAB - HCMUT VNU 
+  - organization: HIGH PERFORMANCE COMPUTING LAB - HCMUT VNU
     location: Ho Chi Minh, Vietnam
     title: Research Assistant
     duration: July 2016 - July 2017

@@ -2,7 +2,7 @@
 layout: page
 title: About Me
 tags: [about]
-date: 2021-09-21
+date: 2025-12-09
 comments: false
 next: experience
 ---
@@ -10,25 +10,33 @@ next: experience
 <div class="about-hero">
     <img src="{{ site.avatar }}" alt="{{ site.title }}" class="img-circle about-hero-photo" loading="lazy">
     <div class="about-hero-text">
-        <p class="about-lead">I am a Computer Science Ph.D. candidate at the <a href="https://www.usc.edu">University of Southern California</a>, and a Graduate Research Assistant in the <a href="https://scitech.group">Science Automation Technologies</a> group at the <a href="https://www.isi.edu">USC Information Sciences Institute</a>, advised by Professor <a href="https://deelman.isi.edu">Ewa Deelman</a>.</p>
+        <p class="about-lead">I am a Machine Learning Engineer at <a href="https://caddi.com">CADDi</a>, building production VLM/GenAI systems &mdash; RAG, agentic pipelines, and cross-modal retrieval. I hold a Ph.D. in Computer Science from the <a href="https://www.usc.edu">University of Southern California</a>, advised by Professor <a href="https://deelman.isi.edu">Ewa Deelman</a>, and I'm Oxford ML&times;Finance-trained.</p>
         <div class="about-badges">
-            <span class="badge"><i class="fa fa-fw fa-graduation-cap" aria-hidden="true"></i> Ph.D. Candidate, USC</span>
-            <span class="badge"><i class="fa fa-fw fa-user" aria-hidden="true"></i> Advisor: Ewa Deelman</span>
-            <span class="badge"><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Los Angeles, CA</span>
+            <span class="badge"><i class="fa fa-fw fa-briefcase" aria-hidden="true"></i> ML Engineer, CADDi</span>
+            <span class="badge"><i class="fa fa-fw fa-graduation-cap" aria-hidden="true"></i> Ph.D., USC</span>
+            <span class="badge"><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Ho Chi Minh City, Vietnam</span>
         </div>
     </div>
 </div>
 
-<p class="about-body">I received my Bachelor of Engineering in Computer Engineering, Honors Program, from the <a href="https://www.hcmut.edu.vn">Ho Chi Minh City University of Technology, Vietnam National University</a>. My research centers on making large-scale scientific workflows run efficiently on HPC and cloud platforms &mdash; from in situ data processing to resource provisioning for ensembles of simulations.</p>
+<p class="about-body">Before CADDi, I was a Senior Algorithm Engineer at <a href="https://bioturing.com">BioTuring</a> and a Senior Machine Learning Engineer at <a href="https://momo.vn">MoMo</a>, shipping production ML pipelines for cell-nuclei segmentation and financial fraud detection, respectively. I received my Bachelor of Engineering in Computer Engineering (Honors Program) from the <a href="https://www.hcmut.edu.vn">Ho Chi Minh City University of Technology, Vietnam National University</a>. My Ph.D. research focused on making large-scale scientific workflows run efficiently on HPC and cloud platforms &mdash; from in situ data processing to resource provisioning for ensembles of simulations.</p>
 
-### Research Focus
+### Current Focus
+
+<ul class="chip-list">
+    <li class="chip"><i class="fa fa-fw fa-comments" aria-hidden="true"></i> VLMs &amp; GenAI</li>
+    <li class="chip"><i class="fa fa-fw fa-search" aria-hidden="true"></i> RAG &amp; Agentic Pipelines</li>
+    <li class="chip"><i class="fa fa-fw fa-cube" aria-hidden="true"></i> Cross-Modal 2D&ndash;3D Retrieval</li>
+    <li class="chip"><i class="fa fa-fw fa-server" aria-hidden="true"></i> MLOps on GCP</li>
+</ul>
+
+### Research Background
 
 <ul class="chip-list">
     <li class="chip"><i class="fa fa-fw fa-microchip" aria-hidden="true"></i> In Situ Processing</li>
     <li class="chip"><i class="fa fa-fw fa-bar-chart" aria-hidden="true"></i> Big Data Analytics</li>
     <li class="chip"><i class="fa fa-fw fa-sitemap" aria-hidden="true"></i> Scientific Workflow Management</li>
-    <li class="chip"><i class="fa fa-fw fa-server" aria-hidden="true"></i> High Performance Computing</li>
-    <li class="chip"><i class="fa fa-fw fa-cloud" aria-hidden="true"></i> Distributed Systems</li>
+    <li class="chip"><i class="fa fa-fw fa-cloud" aria-hidden="true"></i> High Performance Computing</li>
 </ul>
 
 ### Explore More

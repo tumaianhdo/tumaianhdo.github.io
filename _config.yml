@@ -1,8 +1,8 @@
 # Site
 title:              'Tu Mai Anh Do'
-bio:                'Ph.D. Candidate in Computer Science'
-university:         'University of Southern California, Los Angeles, California, USA'
-description:        "Tu Mai Anh Do is a Ph.D. Candidate at the University of Southern Californa"
+bio:                'Machine Learning Engineer &bull; Ph.D. in Computer Science'
+university:         'CADDi, Ho Chi Minh City, Vietnam'
+description:        "Tu Mai Anh Do is a Machine Learning Engineer at CADDi and a Ph.D. in Computer Science from the University of Southern California, working on VLMs, RAG, and agentic pipelines."
 reading_time:       true
 words_per_minute:   200
 logo:               'assets/img/logo.png'
@@ -12,7 +12,7 @@ tiled_bg:           false   # Set this true if you want to tile your background 
 locale:             en_US
 url:                https://tumaianhdo.github.io
 # url:                
-resume:             https://github.com/tumaianhdo/tumaianhdo.github.io/raw/master/uploads/resume.pdf
+resume:             https://github.com/tumaianhdo/tumaianhdo.github.io/raw/master/uploads/cv.pdf
 google.verify:      JLYK94aqqr92rnl1VPg9ilzzRtOTs5nwBVqyIlcwbtA
 
 # Jekyll
