@@ -44,20 +44,30 @@ h3.title a {
 	ul {
 		list-style: none;
 		padding-left: 0;
+		margin: 0 0 14px;
 	}
 	li {
-		padding: 10px 18px;
+		padding: 16px 22px;
 		margin: 0 10px;
 		text-decoration: none;
 		background: $white;
 		color: $color_shark;
+		border-radius: 8px;
+		border-left: 4px solid $info;
+		box-shadow: 0 2px 6px rgba($color_shark, 0.12);
+		@include transition((transform .2s ease, box-shadow .2s ease));
 		// display: flex;
+		&:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 10px 22px rgba($color_shark, 0.2);
+		}
 		a {
 			@include font-rem(18);
 			text-decoration: none;
 			// color: $color_shark;
 			color: #3242d1;
 			font-weight: bolder;
+			@include transition(color .2s ease);
             &:hover {
                 color: $red;
             }
@@ -66,13 +76,24 @@ h3.title a {
 			font-weight: lighter;
 			@include font-rem(14);
 			display: inline;
+			line-height: 1.6;
 		}
 	}
 	.btn {
         @include font-rem(14);
 		padding: 5px 10px;
 		border-color: inherit;
+		@include transition(all .2s ease);
     }
+	.label {
+		@include transition(background-color .2s ease);
+	}
+	.buttons {
+		margin-top: 10px;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 6px;
+	}
 	.label {
 		padding: 1px 5px;
 		@include font-rem(15);

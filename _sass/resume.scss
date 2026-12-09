@@ -4,6 +4,16 @@
     // float: right;
     flex: 0 0 20%;
   }
+
+.resume-title {
+    margin: 2px auto;
+}
+
+.resume-duration {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: $info;
+}
   
 // @media (min-width: 768px) {
 //     .resume-date {

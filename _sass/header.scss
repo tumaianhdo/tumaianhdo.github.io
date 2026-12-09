@@ -76,10 +76,11 @@
     margin: 5px;
     border-radius: 50%;
     border: 2px solid #FFF;
-    transition: all .7s;
+    transition: background-color .22s ease, color .22s ease, transform .22s ease;
     &:hover {
       color: $main;
       background: #FFF;
+      transform: translateY(-3px) scale(1.08);
     }
     &:active {
       color: $main;

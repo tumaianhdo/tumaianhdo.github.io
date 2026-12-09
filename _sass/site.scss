@@ -9,6 +9,7 @@
 
 html {
 	@extend %extend1;
+	scroll-behavior: smooth;
 }
 body {
 	@extend %extend1;
@@ -21,6 +22,19 @@ body {
 	@media #{$small} {
 	    background-image: none !important;
 		background: $white;
+	}
+}
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.001ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.001ms !important;
+		scroll-behavior: auto !important;
 	}
 }
 * {
@@ -82,9 +96,9 @@ body {
 	//background-color: $container;
 	color: $color_shark;
 	z-index: 1;
-	border-radius: 3px;
-	box-shadow: 0 0 10px 0 rgba($color_shark,0.3);
-	@include transition(.5s);
+	border-radius: 10px;
+	box-shadow: 0 8px 32px 0 rgba($black,0.35);
+	@include transition((transform .4s ease, opacity .4s ease));
 	@media #{$small} {
 		width: 100%;
 	    box-shadow: none;
@@ -115,19 +129,21 @@ body {
 	left: 50%;
 	transform: translate(-50%, 0%);
 	margin: 4rem 12.5%;
-	background: $container;
-	opacity: 0.6;
+	background: rgba(26, 34, 44, 0.78);
+	-webkit-backdrop-filter: blur(6px);
+	backdrop-filter: blur(6px);
 	color: $color_wrapper;
 	padding: 2em;
-	border-radius: 3px;
-	box-shadow: 0 0 10px 0 rgba($color_shark,0.3);
+	border-radius: 10px;
+	box-shadow: 0 8px 32px 0 rgba($black,0.4);
 	@include center-block();
-	/*@include transition(.5s);*/
+	@include transition((transform .4s ease, opacity .4s ease));
 	@media #{$small} {
 		width: 90%;
 		/*margin: 1rem 5%;*/
 		/*padding: 2em 0;*/
 	    box-shadow: none;
+		background: rgba(26, 34, 44, 0.92);
 	}
 }
 #disqus_thread {

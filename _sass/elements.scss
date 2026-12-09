@@ -7,9 +7,15 @@
 	text-decoration: none;
 	background: $white;
 	color: $color_shark;
+	@include transition((box-shadow .2s ease, color .2s ease, transform .2s ease));
 	&:hover {
-		box-shadow: 0 0 1px 0 rgba($color_shark,0.5);
+		box-shadow: 0 4px 10px rgba($color_shark,0.25);
 		color: $red;
+		transform: translateY(-2px);
+	}
+	&:focus-visible {
+		outline: 2px solid $info;
+		outline-offset: 2px;
 	}
 }
 .social-btn {
@@ -81,20 +87,34 @@
 	ul {
 		list-style: none;
 		padding-left: 0;
+		margin: 0 0 14px;
 	}
 	li {
-		padding: 10px 18px;
+		padding: 16px 22px;
 		margin: 0 10px;
 		text-decoration: none;
 		background: $white;
 		color: $color_shark;
 		display: flex;
+		align-items: center;
+		border-radius: 8px;
+		border-left: 4px solid $info;
+		box-shadow: 0 2px 6px rgba($color_shark, 0.12);
+		@include transition((transform .2s ease, box-shadow .2s ease));
+		&:hover {
+			transform: translateY(-3px);
+			box-shadow: 0 10px 22px rgba($color_shark, 0.2);
+		}
+		@media #{$small} {
+			flex-wrap: wrap;
+		}
 		a {
 			@include font-rem(18);
 			text-decoration: none;
 			// color: $color_shark;
 			color: #3242d1;
 			font-weight: bolder;
+			@include transition(color .2s ease);
             &:hover {
                 color: $red;
             }
@@ -102,10 +122,12 @@
 		p {
 			font-weight: lighter;
 			@include font-rem(14);
+			line-height: 1.6;
 		}
 	}
 	.btn {
         @include font-rem(14);
+		@include transition(all .2s ease);
     }
 }
 
@@ -149,6 +171,11 @@ img {
 	border: 2px solid $white;
 	height: 200px;
 	width: 200px;
+	@include transition((transform .3s ease, box-shadow .3s ease));
+	&:hover {
+		transform: scale(1.04);
+		box-shadow: 0 8px 24px rgba($black, 0.35);
+	}
 }
 .author-photo {
     background-color: $white;
@@ -216,9 +243,15 @@ kbd {
 
 // go up button
 .goup-container {
-    border-radius: 3px !important;
+    border-radius: 50% !important;
     border-color: rgba($color_mercury,0.5) rgba($color_bon_jour,0.5) $color_mischka !important;
     border: 1px solid;
+	box-shadow: 0 4px 14px rgba($black, 0.25) !important;
+	@include transition((transform .2s ease, box-shadow .2s ease));
+	&:hover {
+		transform: translateY(-2px) scale(1.05);
+		box-shadow: 0 8px 20px rgba($black, 0.35) !important;
+	}
 	@media #{$small} {
 		display: none !important;
 	}
