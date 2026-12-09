@@ -42,22 +42,22 @@ next: experience
 ### Explore More
 
 <div class="quick-links">
-    <a class="quick-link-card" href="{{ site.url }}/experience/">
+    <a class="quick-link-card" href="{{ "experience/" | absolute_url }}">
         <i class="fa fa-fw fa-briefcase" aria-hidden="true"></i>
         <span class="quick-link-title">Experience</span>
         <span class="quick-link-desc">Research &amp; industry roles</span>
     </a>
-    <a class="quick-link-card" href="{{ site.url }}/education/">
+    <a class="quick-link-card" href="{{ "education/" | absolute_url }}">
         <i class="fa fa-fw fa-graduation-cap" aria-hidden="true"></i>
         <span class="quick-link-title">Education</span>
         <span class="quick-link-desc">Degrees &amp; coursework</span>
     </a>
-    <a class="quick-link-card" href="{{ site.url }}/publications/">
+    <a class="quick-link-card" href="{{ "publications/" | absolute_url }}">
         <i class="fa fa-fw fa-book" aria-hidden="true"></i>
         <span class="quick-link-title">Publications</span>
         <span class="quick-link-desc">Papers &amp; talks</span>
     </a>
-    <a class="quick-link-card" href="{{ site.url }}/uploads/{{ site.cv }}" target="_blank" rel="noopener noreferrer">
+    <a class="quick-link-card" href="{{ site.cv | prepend: "uploads/" | absolute_url }}" target="_blank" rel="noopener noreferrer">
         <i class="fa fa-fw fa-file-pdf-o" aria-hidden="true"></i>
         <span class="quick-link-title">Resume</span>
         <span class="quick-link-desc">Download PDF</span>

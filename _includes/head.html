@@ -19,34 +19,34 @@
     <meta property="og:type" content="article">
     <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
     {% if page.excerpt %}<meta property="og:description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.url }}">
+    <meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}">
     <meta property="og:site_name" content="{{ site.title }}">
     <meta property="og:image" content="{{ site.logo | absolute_url }}">
     {% if site.google.verify %}
     <!-- Webmaster Tools verfication -->
     <meta name="google-site-verification" content="{{ site.google.verify }}">{% endif %}
     {% if site.bing-verify %}    <meta name="msvalidate.01" content="{{ site.bing-verify }}">{% endif %}
-    {% capture canonical %}{{ site.url }}{% if site.permalink contains '.html' %}{{ page.url }}{% else %}{{ page.url | remove:'index.html' | strip_slash }}{% endif %}{% endcapture %}
-    <link rel="canonical" href="{{ canonical }}">
-    <link href="{{ site.url }}/feed.xml" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
+    {% if site.permalink contains '.html' %}{% assign canonical_path = page.url %}{% else %}{% assign canonical_path = page.url | remove:'index.html' | strip_slash %}{% endif %}
+    <link rel="canonical" href="{{ canonical_path | absolute_url }}">
+    <link href="{{ "feed.xml" | absolute_url }}" type="application/atom+xml" rel="alternate" title="{{ site.title }} Feed">
     <!-- Handheld -->
     <meta name="HandheldFriendly" content="True">
     <meta name="MobileOptimized" content="320">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- CSS -->
-    <link rel="stylesheet" href="{{ site.url }}/assets/css/main.css">
-    <link rel="stylesheet" href="{{ site.url }}/assets/academicons/css/academicons.css">
+    <link rel="stylesheet" href="{{ "assets/css/main.css" | absolute_url }}">
+    <link rel="stylesheet" href="{{ "assets/academicons/css/academicons.css" | absolute_url }}">
     <!-- JS -->
-    <script src="{{ site.url }}/assets/js/modernizr-3.3.1.custom.min.js"></script>
+    <script src="{{ "assets/js/modernizr-3.3.1.custom.min.js" | absolute_url }}"></script>
     <script src="//cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-    <script src="{{ site.url }}/assets/js/sweet-scroll.min.js"></script>
-    <script src="{{ site.url }}/assets/js/main.js"></script>
+    <script src="{{ "assets/js/sweet-scroll.min.js" | absolute_url }}"></script>
+    <script src="{{ "assets/js/main.js" | absolute_url }}"></script>
     <!-- Favicons -->
-    <link rel="apple-touch-icon" sizes="192x192" href="{{ site.url }}/assets/img/favicons/favicon-192x192.png">
-    <link rel="apple-touch-icon" sizes="16x16" href="{{ site.url }}/assets/img/favicons/favicon-16x16.png">
-    <link rel="apple-touch-icon" sizes="32x32" href="{{ site.url }}/assets/img/favicons/favicon-32x32.png">
-    <link rel="apple-touch-icon" sizes="512x512" href="{{ site.url }}/assets/img/favicons/favicon-512x512.png">
-    <link rel="shortcut icon" type="image/png" href="{{ site.url }}/favicon.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="{{ "assets/img/favicons/favicon-192x192.png" | absolute_url }}">
+    <link rel="apple-touch-icon" sizes="16x16" href="{{ "assets/img/favicons/favicon-16x16.png" | absolute_url }}">
+    <link rel="apple-touch-icon" sizes="32x32" href="{{ "assets/img/favicons/favicon-32x32.png" | absolute_url }}">
+    <link rel="apple-touch-icon" sizes="512x512" href="{{ "assets/img/favicons/favicon-512x512.png" | absolute_url }}">
+    <link rel="shortcut icon" type="image/png" href="{{ "favicon.png" | absolute_url }}" />
     <link rel="shortcut icon" type="image/x-icon" href="{{ "favicon.ico" | absolute_url }}" />
     <!-- Google site verification-->
     <!-- <meta name="google-site-verification" content="JLYK94aqqr92rnl1VPg9ilzzRtOTs5nwBVqyIlcwbtA" /> -->
