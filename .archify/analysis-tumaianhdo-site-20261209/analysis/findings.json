@@ -1,0 +1,2496 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "70687f7c20a8773c74c4942b8f634c046db1651d",
+    "sourceKind": "working-tree",
+    "root": ".",
+    "url": "https://github.com/tumaianhdo/tumaianhdo.github.io.git",
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "snapshotId": "b79971f975cc08d01f1863268ce7b219885874ff72b6416ae596059f4629a5fb"
+  },
+  "rules": [
+    "coupling/import-cycle",
+    "coupling/cycle",
+    "coupling/hub",
+    "coupling/concentration",
+    "coupling/internal-leak",
+    "complexity/function"
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 22,
+    "info": 26,
+    "suppressed": 0
+  },
+  "analysis": {
+    "analyzer": {
+      "name": "@archify/code-analysis",
+      "version": "0.1.0-dev.1"
+    },
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "configDigest": "84c732a1362d2dc09714b5416b0a47b9ea8b8f9c6cfe5e33473d4b4868eb4aac",
+    "ruleVersions": {
+      "complexity/function": 1,
+      "coupling/concentration": 1,
+      "coupling/cycle": 2,
+      "coupling/hub": 1,
+      "coupling/import-cycle": 3,
+      "coupling/internal-leak": 1
+    },
+    "tsProjects": [
+      {
+        "config": null,
+        "optionsDigest": "9167281fd736d5b33fbf5d47ebaf96e43bc05c1e45b269faf80a3020c23a13fd",
+        "files": [
+          "assets/js/jquery-1.12.0.min.js",
+          "assets/js/jquery.dlmenu.min.js",
+          "assets/js/jquery.fitvid.min.js",
+          "assets/js/jquery.goup.min.js",
+          "assets/js/jquery.magnific-popup.min.js",
+          "assets/js/main.js",
+          "assets/js/modernizr-3.3.1.custom.min.js",
+          "assets/js/scripts.js",
+          "assets/js/sweet-scroll.min.js",
+          "assets/js/wow.min.js"
+        ],
+        "members": [
+          "assets/js/jquery-1.12.0.min.js",
+          "assets/js/jquery.dlmenu.min.js",
+          "assets/js/jquery.fitvid.min.js",
+          "assets/js/jquery.goup.min.js",
+          "assets/js/jquery.magnific-popup.min.js",
+          "assets/js/main.js",
+          "assets/js/modernizr-3.3.1.custom.min.js",
+          "assets/js/scripts.js",
+          "assets/js/sweet-scroll.min.js",
+          "assets/js/wow.min.js"
+        ],
+        "sdkIndex": 0,
+        "sdkVersion": "5.9.3"
+      }
+    ],
+    "tsSdks": [
+      {
+        "version": "5.9.3",
+        "source": "bundled",
+        "status": "fallback",
+        "packagePath": null
+      }
+    ],
+    "coverage": {
+      "files": 10,
+      "excludedRoles": [
+        "generated",
+        "test"
+      ],
+      "parseErrors": []
+    }
+  },
+  "diagnostics": [
+    {
+      "id": "COMP-756d50e128c7",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec> in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 154 (4 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>",
+        "line": 2,
+        "endLine": 5
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 154,
+        "nesting": 2,
+        "deepestLine": 2,
+        "length": 4
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          5
+        ],
+        "sha256": "4c43a4ff43aae05b3c85b6cec38162e5093618a2691d3b907100179577b29896"
+      }
+    },
+    {
+      "id": "COMP-d123bd45b4a1",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.Ga in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 18 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.Ga",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-c543d3c2c6d5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.Ha in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 25 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.Ha",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 25,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-711e28935152",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.R in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 24 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.R",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 24,
+        "nesting": 2,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-9a8c325400ee",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.S in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 19 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.S",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 4,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-caa689ea7cc4",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.Vb in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 16 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.Vb",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 3,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-e1819a680b2b",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.Wb in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 25 and nesting depth 6 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.Wb",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 25,
+        "nesting": 6,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-628319bb9d63",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.X in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 22 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.X",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 22,
+        "nesting": 2,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-627233df27d5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.ajax in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 58 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.ajax",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 58,
+        "nesting": 3,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-a31a9e55ccc1",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.ajax.<locals>.y in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 25 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.ajax.<locals>.y",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 25,
+        "nesting": 0,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-d788e8d1f9f6",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.attr in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 18 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.attr",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 1,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-3633d213ea35",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.cb in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 19 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.cb",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 1,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-6c80d1f62ccb",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.clone in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 18 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.clone",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-a41478ac9dba",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.event.add in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 25 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.event.add",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 25,
+        "nesting": 2,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-30ba5ea96a6b",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.event.dispatch in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 17 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.event.dispatch",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-f39bc74ae9ae",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.event.handlers in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 17 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.event.handlers",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 4,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-f25a8ba879b3",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.event.mouseHooks.filter in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 28 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.event.mouseHooks.filter",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 0,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-a82bf801e1be",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.event.remove in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 34 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.event.remove",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 34,
+        "nesting": 4,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-46dc966f4f14",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.event.trigger in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 53 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.event.trigger",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 53,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-0d7f2f6c4279",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.fa in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 43 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.fa",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 43,
+        "nesting": 5,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-d885e3ede5a8",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.fa.matchesSelector in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 15 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.fa.matchesSelector",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 3,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-aa9bef4edf9e",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.fa.select in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 28 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.fa.select",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 4,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-bfa777a1f0d4",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.fa.setDocument in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 80 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.fa.setDocument",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 80,
+        "nesting": 3,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-379f3b10777b",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.fa.tokenize in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 16 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.fa.tokenize",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 2,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-9aa8e41871bc",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.fb in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 16 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.fb",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 2,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-172a8494c9aa",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.html in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 17 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.html",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 17,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-67732400751d",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.ja in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 34 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.ja",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 34,
+        "nesting": 5,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-0377ac3854cc",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.n.fn.extend in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 21 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.n.fn.extend",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 21,
+        "nesting": 3,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-3e2e3a2d29d5",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.n.fn.init in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 29 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.n.fn.init",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 29,
+        "nesting": 4,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-8f5d28c7613c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.n.speed in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 16 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.n.speed",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 0,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-40202cff6b01",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.ob in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 40 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.ob",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 40,
+        "nesting": 4,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-d0005ee2ee6c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.ra in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 20 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.ra",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 20,
+        "nesting": 4,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-d2b5de9f3331",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.removeClass in assets/js/jquery-1.12.0.min.js has nesting depth 5 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.removeClass",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 12,
+        "nesting": 5,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-4dcfd6d50708",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.selectors.filter.CHILD in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 51 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.selectors.filter.CHILD",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 51,
+        "nesting": 5,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-3b76192925e6",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.stop in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 19 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.stop",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 2,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-00ef05bc37c4",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.style in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 28 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.style",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 28,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "06e02446907267f7ad0616f95831a57593e19c3b32f77caa7d43bedb6cdf5389"
+      }
+    },
+    {
+      "id": "COMP-9e905a2e066a",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.toggleClass in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 15 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.toggleClass",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 15,
+        "nesting": 2,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-54af4c3321b2",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.va in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 32 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.va",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 32,
+        "nesting": 4,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-90600390e8d7",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.val in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 19 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.val",
+        "line": 4,
+        "endLine": 4
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 1,
+        "deepestLine": 4,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          4,
+          4
+        ],
+        "sha256": "b8a4eef19fce212eee0101fb366a197c71d6f79a622c7e58ffeb046b5ecfdb4b"
+      }
+    },
+    {
+      "id": "COMP-4b5d3796b14e",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.wa in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 18 and nesting depth 5 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.wa",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 5,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-ac6276be880c",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(a,b){\"objec>.<locals>.xa.<locals>.f in assets/js/jquery-1.12.0.min.js has cyclomatic complexity 36 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery-1.12.0.min.js",
+        "function": "<callback of function(a,b){\"objec>.<locals>.xa.<locals>.f",
+        "line": 2,
+        "endLine": 2
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 36,
+        "nesting": 4,
+        "deepestLine": 2,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery-1.12.0.min.js"
+        ],
+        "lines": [
+          2,
+          2
+        ],
+        "sha256": "cbf85f54b185da9b77df9f954436dbe792e97926a800ebff0519a227b3c6634a"
+      }
+    },
+    {
+      "id": "COMP-03c345ce791d",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<anonymous>.<locals>.t.fn.fitVids in assets/js/jquery.fitvid.min.js has cyclomatic complexity 19 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery.fitvid.min.js",
+        "function": "<anonymous>.<locals>.t.fn.fitVids",
+        "line": 1,
+        "endLine": 1
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 19,
+        "nesting": 2,
+        "deepestLine": 1,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery.fitvid.min.js"
+        ],
+        "lines": [
+          1,
+          1
+        ],
+        "sha256": "bfa1ae2cb01889a1b42a3b4ecd3d5e221bea163521953702d0c36149357da5ea"
+      }
+    },
+    {
+      "id": "COMP-c70e52a744af",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<anonymous>.<locals>.e.goup in assets/js/jquery.goup.min.js has cyclomatic complexity 29 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery.goup.min.js",
+        "function": "<anonymous>.<locals>.e.goup",
+        "line": 10,
+        "endLine": 10
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 29,
+        "nesting": 3,
+        "deepestLine": 10,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery.goup.min.js"
+        ],
+        "lines": [
+          10,
+          10
+        ],
+        "sha256": "2656853951ee3607a5c2a115048f9ab3d9e9f43f10cf2df2a662f37ecdb46fc0"
+      }
+    },
+    {
+      "id": "COMP-387c1959ae8f",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of (function(a){typeofd>.<locals>.prototype._openClick in assets/js/jquery.magnific-popup.min.js has cyclomatic complexity 16 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery.magnific-popup.min.js",
+        "function": "<callback of (function(a){typeofd>.<locals>.prototype._openClick",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 16,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery.magnific-popup.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "1fba6aaba6299314cb734e6538496b6932586599188b17f120fc7a3e29f8fbc0"
+      }
+    },
+    {
+      "id": "COMP-423ecccf0903",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of (function(a){typeofd>.<locals>.prototype.open in assets/js/jquery.magnific-popup.min.js has cyclomatic complexity 38 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/jquery.magnific-popup.min.js",
+        "function": "<callback of (function(a){typeofd>.<locals>.prototype.open",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 38,
+        "nesting": 3,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/jquery.magnific-popup.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "1fba6aaba6299314cb734e6538496b6932586599188b17f120fc7a3e29f8fbc0"
+      }
+    },
+    {
+      "id": "COMP-09f790e9e045",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<anonymous> in assets/js/modernizr-3.3.1.custom.min.js has cyclomatic complexity 18 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/modernizr-3.3.1.custom.min.js",
+        "function": "<anonymous>",
+        "line": 3,
+        "endLine": 3
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 18,
+        "nesting": 1,
+        "deepestLine": 3,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/modernizr-3.3.1.custom.min.js"
+        ],
+        "lines": [
+          3,
+          3
+        ],
+        "sha256": "9863585680451d62c6218ef222f8ab72f1bf0f789cc478265a4316dd210bc22b"
+      }
+    },
+    {
+      "id": "COMP-bf561e2b4487",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "warning",
+      "confidence": 1,
+      "message": "<callback of function(t,n){\"objec> in assets/js/sweet-scroll.min.js has cyclomatic complexity 32 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/sweet-scroll.min.js",
+        "function": "<callback of function(t,n){\"objec>",
+        "line": 8,
+        "endLine": 8
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 25,
+          "nesting": 6
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 32,
+        "nesting": 2,
+        "deepestLine": 8,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/sweet-scroll.min.js"
+        ],
+        "lines": [
+          8,
+          8
+        ],
+        "sha256": "cdf6e97bc88679d451d4ea37081c55c401c68493ac69bba0bd244746e4d89542"
+      }
+    },
+    {
+      "id": "COMP-442be85af058",
+      "code": "complexity/function",
+      "dimension": "complexity",
+      "severity": "info",
+      "confidence": 1,
+      "message": "<callback of function(t,n){\"objec>.<locals>.value in assets/js/sweet-scroll.min.js has cyclomatic complexity 24 (1 lines). More independent paths make it harder to read and to test fully; this is a maintenance signal, not a defect.",
+      "subject": {
+        "file": "assets/js/sweet-scroll.min.js",
+        "function": "<callback of function(t,n){\"objec>.<locals>.value",
+        "line": 8,
+        "endLine": 8
+      },
+      "evidence": {
+        "threshold": {
+          "complexity": 15,
+          "nesting": 5
+        },
+        "thresholds": {
+          "info": {
+            "complexity": 15,
+            "nesting": 5
+          },
+          "warning": {
+            "complexity": 25,
+            "nesting": 6
+          }
+        },
+        "complexity": 24,
+        "nesting": 3,
+        "deepestLine": 8,
+        "length": 1
+      },
+      "supportedFixes": [
+        "start at the deepest nested block: extract it into a named helper with its own tests",
+        "replace long if/elif chains on one value with a lookup table or dispatch",
+        "return early for edge cases so the main path is not nested",
+        "if the branching is inherent, raise the threshold in the analysis config rather than splitting artificially"
+      ],
+      "evidenceDigest": {
+        "files": [
+          "assets/js/sweet-scroll.min.js"
+        ],
+        "lines": [
+          8,
+          8
+        ],
+        "sha256": "cdf6e97bc88679d451d4ea37081c55c401c68493ac69bba0bd244746e4d89542"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "mode": "standalone",
+  "ir": null,
+  "map": null,
+  "inputs": {
+    "graphSha256": "2a63f45173b6419019adac96f80f42f874f0a762d2292ebf5375c1c1de1573bc",
+    "findingsSha256": "6ce1df6b52e4abaf357286c97ea75267420fe376678e2cbd0b1980f64a2fd1f8"
+  },
+  "run": {
+    "locale": "en",
+    "openAnalysis": true,
+    "resume": {
+      "command": "node /home/tu_do_mai_anh_caddi_jp/.agents/skills/archify/bin/archify.mjs start /home/tu_do_mai_anh_caddi_jp/personal_website --out /home/tu_do_mai_anh_caddi_jp/personal_website/.archify/analysis-tumaianhdo-site-20261209 --locale en --baseline /home/tu_do_mai_anh_caddi_jp/personal_website/.archify/analysis-tumaianhdo-site-20261209/baseline.json --quality standard",
+      "shell": "POSIX sh"
+    },
+    "suppressed": [],
+    "exclude": [
+      "**/node_modules/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/target/**/*.java",
+      "**/coverage/**",
+      "**/*.d.ts",
+      "**/venv/**",
+      "**/venv-*/**",
+      "**/.venv/**",
+      "**/site-packages/**",
+      "**/__pycache__/**",
+      "**/.pytest_cache/**",
+      "**/.git/**",
+      "**/_archive/**"
+    ],
+    "otherLanguages": [],
+    "boundaries": null
+  }
+}

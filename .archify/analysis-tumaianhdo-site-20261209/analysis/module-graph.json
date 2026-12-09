@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "repository": {
+    "revision": null,
+    "baseRevision": "70687f7c20a8773c74c4942b8f634c046db1651d",
+    "sourceKind": "working-tree",
+    "root": ".",
+    "url": "https://github.com/tumaianhdo/tumaianhdo.github.io.git",
+    "language": "ts",
+    "adapter": "typescript@5.9.3",
+    "adapterRevision": 30,
+    "snapshotId": "b79971f975cc08d01f1863268ce7b219885874ff72b6416ae596059f4629a5fb"
+  },
+  "grouping": {
+    "depth": 2,
+    "packageBoundaries": true,
+    "groups": []
+  },
+  "excluded": {
+    "roles": [
+      "generated",
+      "test"
+    ],
+    "files": 0
+  },
+  "modules": [
+    {
+      "id": "assets-js",
+      "label": "assets/js",
+      "path": "assets/js",
+      "files": 10,
+      "loc": 109,
+      "fanIn": 0,
+      "fanOut": 0,
+      "instability": null,
+      "entry": [
+        "assets/js/main.js",
+        "assets/js/jquery-1.12.0.min.js",
+        "assets/js/jquery.dlmenu.min.js"
+      ]
+    }
+  ],
+  "fileModules": {
+    "assets/js/jquery-1.12.0.min.js": "assets-js",
+    "assets/js/jquery.dlmenu.min.js": "assets-js",
+    "assets/js/jquery.fitvid.min.js": "assets-js",
+    "assets/js/jquery.goup.min.js": "assets-js",
+    "assets/js/jquery.magnific-popup.min.js": "assets-js",
+    "assets/js/main.js": "assets-js",
+    "assets/js/modernizr-3.3.1.custom.min.js": "assets-js",
+    "assets/js/scripts.js": "assets-js",
+    "assets/js/sweet-scroll.min.js": "assets-js",
+    "assets/js/wow.min.js": "assets-js"
+  },
+  "edges": [],
+  "unresolved": {
+    "external": 1,
+    "outside": 0,
+    "unknown": 0,
+    "opaque": 0
+  }
+}
