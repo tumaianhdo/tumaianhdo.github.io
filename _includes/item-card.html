@@ -1,0 +1,24 @@
+{% if include.card_type == "publication" %}
+<span class="label">{{ include.item.type }}</span>
+<p>{{ include.item.authors }}. {{ include.item.title }}. In: {{ include.item.revenue }}.{% if include.item.funding %} Funding Acknowledgments: {{ include.item.funding }}.{% endif %}</p>
+<div class="buttons">
+    {% if include.item.doi %}
+        <a href="https://doi.org/{{ include.item.doi }}" class="btn zoombtn">DOI</a>
+    {% else %}
+        {% if include.item.poster %}
+            <a href="{{ include.item.poster }}" class="btn zoombtn">Poster</a>
+        {% else %}
+           <a class="btn">To appear</a>
+        {% endif %}
+    {% endif %}
+</div>
+{% elsif include.card_type == "experience" %}
+<div class="resume-content">
+    <h2 class="resume-title">{{ include.item.title }}</h2>
+    <a class="zoombtn" href="{{ include.item.url }}">{{ include.item.organization }}, {{ include.item.location }} </a>
+    <p>{{ include.item.description }}</p>
+</div>
+<div class="resume-date">
+    <span class="resume-duration">{{ include.item.duration }}</span>
+</div>
+{% endif %}

@@ -23,19 +23,12 @@ layout: compress
                         <i class="fa fa-home"></i>
                     </a>
                 </div>
-                <div class="list">
+                {% if page.card_type == "publication" %}{% assign list_class = "post-list" %}{% else %}{% assign list_class = "list" %}{% endif %}
+                <div class="{{ list_class }}">
                     {% for item in site.data[page.yml][page.field] %}
                     <ul>
                         <li class="wow fadeInLeft" data-wow-duration="1.5s">
-                            <div class="resume-content">
-                                <h2 class="resume-title">{{ item.title }}</h2>
-                                <a class="zoombtn" href="{{ item.url }}">{{ item.organization }}, {{ item.location}} </a>
-                                <p>{{ item.description }}</p>
-                            </div>
-                            <div class="resume-date">
-                                <span class="resume-duration">{{ item.duration }}</span>
-                            </div>
-                            <!-- <a href="{{ site.url }}{{ post.url }}" class="btn zoombtn">Read More</a> -->
+                            {% include item-card.html card_type=page.card_type item=item %}
                         </li>
                     </ul>
                     {% endfor %}
