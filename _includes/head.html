@@ -5,11 +5,11 @@
     <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
     {% if page.tags %}<meta name="keywords" content="{{ page.tags | join: ', ' }}">{% endif %}
     <!-- Twitter Cards -->
-    {% if page.feature %}{% capture feature %}{{ page.feature }}{% endcapture %}{% unless feature contains 'http://' or feature contains 'https://' %}{% capture feature %}{{ site.url }}/{{ feature }}{% endcapture %}{% endunless %}
+    {% if page.feature %}{% assign feature = page.feature | absolute_url %}
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="{{ feature }}">
     {% else %}<meta name="twitter:card" content="summary">
-    <meta name="twitter:image" content="{{ site.url }}/{{ site.logo }}">{% endif %}
+    <meta name="twitter:image" content="{{ site.logo | absolute_url }}">{% endif %}
     <meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
     {% if page.excerpt %}<meta name="twitter:description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if site.twitter %}<meta name="twitter:site" content="@{{ site.twitter }}">
@@ -21,7 +21,7 @@
     {% if page.excerpt %}<meta property="og:description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     <meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.url }}">
     <meta property="og:site_name" content="{{ site.title }}">
-    <meta property="og:image" content="{{ site.url }}/{{ site.logo }}">
+    <meta property="og:image" content="{{ site.logo | absolute_url }}">
     {% if site.google.verify %}
     <!-- Webmaster Tools verfication -->
     <meta name="google-site-verification" content="{{ site.google.verify }}">{% endif %}
@@ -47,7 +47,7 @@
     <link rel="apple-touch-icon" sizes="32x32" href="{{ site.url }}/assets/img/favicons/favicon-32x32.png">
     <link rel="apple-touch-icon" sizes="512x512" href="{{ site.url }}/assets/img/favicons/favicon-512x512.png">
     <link rel="shortcut icon" type="image/png" href="{{ site.url }}/favicon.png" />
-    <link rel="shortcut icon" type="image/x-icon" href="{{ site.url }}/favicon.ico" />
+    <link rel="shortcut icon" type="image/x-icon" href="{{ "favicon.ico" | absolute_url }}" />
     <!-- Google site verification-->
     <!-- <meta name="google-site-verification" content="JLYK94aqqr92rnl1VPg9ilzzRtOTs5nwBVqyIlcwbtA" /> -->
     <!-- Background Image -->

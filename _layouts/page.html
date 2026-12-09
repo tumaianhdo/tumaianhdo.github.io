@@ -27,7 +27,7 @@ layout: compress
                     {{ content }}
                 </div>
                 {% if page.next %}
-                <a class="down" href="{{ site.url }}/{{ page.next }}" data-scroll>
+                <a class="down" href="{{ page.next | absolute_url }}" data-scroll>
                     <i class="fa fa-chevron-down" aria-hidden="true"></i>
                 </a>  
                 {% endif %}
