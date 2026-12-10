@@ -299,6 +299,7 @@ kbd {
 	background: rgba($info, 0.12);
 	color: darken($info, 10%);
 	border: 1px solid rgba($info, 0.25);
+	text-align: left; // .content sets justify; a wrapped pill must not stretch its word-spacing
 }
 .chip-list {
 	display: flex;
@@ -319,6 +320,7 @@ kbd {
 	color: $color_shark;
 	box-shadow: 0 2px 6px rgba($color_shark, 0.12);
 	border-left: 3px solid $info;
+	text-align: left; // .content sets justify; a wrapped chip must not stretch its word-spacing
 	@include transition((transform .2s ease, box-shadow .2s ease));
 	&:hover {
 		transform: translateY(-2px);
@@ -346,6 +348,7 @@ kbd {
 	text-decoration: none;
 	border-left: 4px solid $info;
 	box-shadow: 0 2px 6px rgba($color_shark, 0.12);
+	text-align: left; // .content sets justify; wrapped title/desc must not stretch its word-spacing
 	@include transition((transform .2s ease, box-shadow .2s ease, border-color .2s ease));
 	i {
 		@include font-rem(22);
