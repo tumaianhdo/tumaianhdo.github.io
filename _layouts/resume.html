@@ -18,7 +18,9 @@ layout: compress
                 <div class="content">
                     <div class="post-title">
                         <h1>{{ page.title }}</h1>
-                        <a class="btn zoombtn" href="{{ site.resume }}" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-download" aria-hidden="true"></i> Download PDF</a>
+                        <span class="glass-download-mount" data-glass-mount="download-pdf">
+                            <a class="btn zoombtn" href="{{ site.resume }}" target="_blank" rel="noopener noreferrer"><i class="fa fa-fw fa-download" aria-hidden="true"></i> Download PDF</a>
+                        </span>
                     </div>
                     <iframe src="https://docs.google.com/gview?url={{ site.resume }}&embedded=true" width="100%" height="800px" frameborder="0"></iframe>
                     <div class="post-list">
@@ -46,5 +48,7 @@ layout: compress
     {% include scripts.html %}
     <script src="{{ "assets/js/wow.min.js" | absolute_url }}"></script>
     <script type="text/javascript">(new WOW).init();</script>
+    <link rel="stylesheet" href="{{ "assets/css/glass-download-button.css" | absolute_url }}">
+    <script src="{{ "assets/js/glass-download-button.js" | absolute_url }}" defer></script>
 </body>
 </html>

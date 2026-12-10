@@ -77,6 +77,13 @@
       }
     }
 }
+
+// Exposes $info as a CSS custom property so the résumé page's glass Download PDF island
+// (frontend/, a separate React/Tailwind build) can read the site's own accent colour at
+// runtime instead of duplicating the hex value in its own source.
+.glass-download-mount {
+  --glass-info: #{$info};
+}
 .title .btn {
     margin: 10px;
     @include font-rem(16);
